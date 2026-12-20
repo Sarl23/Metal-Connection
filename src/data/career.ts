@@ -8,17 +8,17 @@ export interface Role {
 
 export const experience: Role[] = [
   {
-    period: '2025 — hoy',
-    title: 'Orientadora escolar',
-    org: 'Colegio Seminario de Duitama',
-    place: 'Duitama, Boyacá',
-    current: true,
-  },
-  {
     period: '2020 — hoy',
     title: 'Psicoterapeuta',
     org: 'Consulta independiente',
     current: true,
+  },
+  {
+    period: '2025 — 2026',
+    title: 'Orientadora escolar',
+    org: 'Colegio Seminario de Duitama',
+    place: 'Duitama, Boyacá',
+    current: false,
   },
   { period: '2024', title: 'Psicoterapeuta', org: 'Corporación MenteSana' },
   { period: '2021 — 2023', title: 'Gestora social', org: 'Señales Ltda', place: 'Bogotá' },
