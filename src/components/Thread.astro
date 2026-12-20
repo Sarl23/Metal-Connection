@@ -1,0 +1,54 @@
+---
+// Decorative "hilo de Ariadna": one continuous line that draws itself on load.
+interface Props {
+  class?: string;
+}
+const { class: className } = Astro.props;
+---
+
+<svg
+  class:list={['thread', className]}
+  viewBox="0 0 420 460"
+  fill="none"
+  aria-hidden="true"
+  focusable="false"
+>
+  <path
+    pathLength="1"
+    d="M8 40c70-34 150-30 196 14 52 50 30 132-34 140-58 8-96-50-62-92 30-37 96-30 128 12 44 58 40 150-24 196-56 40-136 22-150-34-12-48 34-84 78-68 40 14 52 66 22 96-22 22-58 22-74 2M88 306c40 60 130 96 214 74 60-16 104-58 110-112"
+    stroke="currentColor"
+    stroke-width="1.75"
+    stroke-linecap="round"
+  ></path>
+  <circle cx="412" cy="268" r="6" fill="currentColor"></circle>
+</svg>
+
+<style>
+  .thread path {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: draw 3.2s cubic-bezier(0.6, 0, 0.2, 1) 0.2s forwards;
+  }
+  .thread circle {
+    opacity: 0;
+    animation: appear 0.4s ease 3.2s forwards;
+  }
+  @keyframes draw {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes appear {
+    to {
+      opacity: 1;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .thread path {
+      stroke-dashoffset: 0;
+    }
+    .thread circle {
+      opacity: 1;
+    }
+  }
+</style>

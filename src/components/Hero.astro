@@ -1,0 +1,42 @@
+---
+import Thread from '@/components/Thread.astro';
+import { site } from '@/data/site';
+---
+
+<section class="overflow-hidden border-b border-rule">
+  <div class="wrap grid gap-10 pb-14 pt-14 md:grid-cols-12 md:pb-20 md:pt-24">
+    <div class="md:col-span-8">
+      <p class="eyebrow">
+        {site.name} — {site.credential}
+      </p>
+      <h1 class="mt-6 text-[clamp(2.75rem,6.4vw,5.25rem)]">
+        Entender cómo funciona tu mente es el <em class="text-brand">primer hilo</em> para
+        desenredarla.
+      </h1>
+      <p class="mt-8 max-w-xl text-lg text-ink-soft">
+        Neuropsicología clínica y psicoterapia integral para niños, adolescentes y adultos.
+        Evaluación, acompañamiento y herramientas concretas, a tu ritmo.
+      </p>
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a href="#contacto" class="btn btn-solid">
+          Agendar una primera cita
+        </a>
+        <a href="#servicios" class="btn btn-ghost">
+          Ver servicios
+        </a>
+      </div>
+    </div>
+    <div class="relative hidden md:col-span-4 md:block">
+      <Thread class="absolute right-0 top-2 h-auto w-full text-brand" />
+    </div>
+  </div>
+
+  <ul class="wrap flex flex-wrap gap-x-8 gap-y-2 border-t border-rule py-5 text-sm font-medium uppercase tracking-[0.12em]">
+    {site.roles.map((role, i) => (
+      <li class="flex items-center gap-8">
+        {i > 0 && <span class="hidden h-1.5 w-1.5 rounded-full bg-brand sm:block" />}
+        {role}
+      </li>
+    ))}
+  </ul>
+</section>
