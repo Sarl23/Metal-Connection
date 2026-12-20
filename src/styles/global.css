@@ -1,0 +1,147 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/fraunces/index.css';
+@import '@fontsource-variable/fraunces/wght-italic.css';
+@import '@fontsource-variable/hanken-grotesk/index.css';
+
+@theme {
+  --color-brand: #922cf2;
+  --color-brand-deep: #5d14a6;
+  --color-brand-wash: #efe3fd;
+  --color-paper: #f7f2ea;
+  --color-paper-dim: #ede6da;
+  --color-ink: #1d1626;
+  --color-ink-soft: #5b5266;
+  --color-rule: #1d162626;
+
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-sans: 'Hanken Grotesk Variable', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+  }
+
+  ::selection {
+    background: var(--color-brand);
+    color: white;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+@layer components {
+  .wrap {
+    width: min(100% - 2.5rem, 76rem);
+    margin-inline: auto;
+  }
+
+  .eyebrow {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-ink-soft);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.85rem 1.4rem;
+    border: 1px solid var(--color-ink);
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition:
+      background-color 0.2s,
+      color 0.2s,
+      border-color 0.2s;
+  }
+
+  .btn-solid {
+    background: var(--color-brand);
+    border-color: var(--color-brand);
+    color: white;
+  }
+  .btn-solid:hover {
+    background: var(--color-ink);
+    border-color: var(--color-ink);
+  }
+  .btn-ghost:hover {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+
+  .link {
+    text-decoration: underline;
+    text-decoration-color: var(--color-brand);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.25em;
+  }
+  .link:hover {
+    color: var(--color-brand);
+  }
+
+  /* Long-form text rendered from service Markdown. */
+  .prose-service {
+    max-width: 38rem;
+  }
+  .prose-service > * + * {
+    margin-top: 1.1em;
+  }
+  .prose-service h2 {
+    font-size: 1.75rem;
+    margin-top: 2.2em;
+  }
+  .prose-service ul,
+  .prose-service ol {
+    padding-left: 1.2rem;
+  }
+  .prose-service ul {
+    list-style: disc;
+  }
+  .prose-service ol {
+    list-style: decimal;
+  }
+  .prose-service li + li {
+    margin-top: 0.4em;
+  }
+  .prose-service li::marker {
+    color: var(--color-brand);
+  }
+}

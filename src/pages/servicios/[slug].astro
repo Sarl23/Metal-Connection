@@ -1,0 +1,60 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import Contact from '@/components/Contact.astro';
+import { url } from '@/lib/url';
+
+export async function getStaticPaths() {
+  const services = await getCollection('services', ({ data }) => !data.draft);
+  return services.map((service) => ({ params: { slug: service.id }, props: { service } }));
+}
+
+const { service } = Astro.props;
+const { Content } = await render(service);
+const { title, summary, audience, format, includes } = service.data;
+---
+
+<Base title={title} description={summary}>
+  <article class="wrap py-14 md:py-20">
+    <a href={url('/#servicios')} class="eyebrow hover:text-brand">
+      ← Todos los servicios
+    </a>
+    <h1 class="mt-8 max-w-4xl text-[clamp(2.5rem,6vw,5rem)]">{title}</h1>
+    <p class="mt-6 max-w-2xl text-xl text-ink-soft">{summary}</p>
+
+    <div class="mt-14 grid gap-12 border-t border-ink pt-10 md:grid-cols-12">
+      <div class="prose-service md:col-span-7">
+        <Content />
+      </div>
+
+      <aside class="md:col-span-4 md:col-start-9">
+        <dl class="space-y-6">
+          <div>
+            <dt class="eyebrow">Para quién</dt>
+            <dd class="mt-1">{audience}</dd>
+          </div>
+          <div>
+            <dt class="eyebrow">Formato</dt>
+            <dd class="mt-1">{format}</dd>
+          </div>
+          {includes.length > 0 && (
+            <div>
+              <dt class="eyebrow">Incluye</dt>
+              <dd class="mt-2">
+                <ul class="border-t border-rule">
+                  {includes.map((item) => (
+                    <li class="border-b border-rule py-2.5">{item}</li>
+                  ))}
+                </ul>
+              </dd>
+            </div>
+          )}
+        </dl>
+        <a href="#contacto" class="btn btn-solid mt-8">
+          Agendar este servicio
+        </a>
+      </aside>
+    </div>
+  </article>
+  <Contact heading="¿Empezamos?" />
+</Base>
