@@ -1,0 +1,37 @@
+---
+import { approaches, site } from '@/data/site';
+---
+
+<section id="sobre-mi" class="bg-ink text-paper">
+  <div class="wrap grid gap-12 py-20 md:grid-cols-12 md:py-28">
+    <div class="md:col-span-5">
+      <p class="eyebrow !text-paper/60">Sobre mí</p>
+      <blockquote class="mt-6 font-display text-3xl leading-tight md:text-[2.6rem]">
+        “Mi misión es contribuir al bienestar y la resiliencia de las personas con un enfoque
+        <em class="text-[#c79bff]">adaptado a cada quien</em>.”
+      </blockquote>
+      <p class="mt-6 text-sm text-paper/60">{site.name}</p>
+    </div>
+
+    <div class="space-y-5 text-paper/85 md:col-span-6 md:col-start-7">
+      <p>
+        Soy psicóloga, psicoterapeuta y magíster en Neuropsicología Clínica. Desde 2017 trabajo en
+        salud mental en consulta, colegios, hospitales y proyectos comunitarios, haciendo
+        evaluación, intervención y prevención con personas y comunidades.
+      </p>
+      <p>
+        Hoy atiendo consulta particular —terapia individual, de pareja, familiar y grupal— y soy
+        orientadora escolar en el Colegio Seminario de Duitama. Esa doble mirada, clínica y
+        educativa, me permite acompañar tanto a quien consulta como a su entorno.
+      </p>
+      <div class="pt-6">
+        <p class="eyebrow !text-paper/60">Enfoques con los que trabajo</p>
+        <ul class="mt-4 flex flex-wrap gap-2">
+          {approaches.map((item) => (
+            <li class="rounded-full border border-paper/30 px-4 py-1.5 text-sm">{item}</li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,29 @@
+---
+import { site } from '@/data/site';
+import { url } from '@/lib/url';
+
+const nav = [
+  { label: 'Servicios', href: url('/#servicios') },
+  { label: 'Sobre mí', href: url('/#sobre-mi') },
+  { label: 'Trayectoria', href: url('/#trayectoria') },
+];
+---
+
+<header class="sticky top-0 z-40 border-b border-rule bg-paper/90 backdrop-blur-sm">
+  <div class="wrap flex h-16 items-center justify-between gap-6">
+    <a href={url('/')} class="font-display text-xl italic tracking-tight">
+      {site.brand}
+      <span class="text-brand">.</span>
+    </a>
+    <nav aria-label="Principal" class="flex items-center gap-7 text-[0.95rem]">
+      {nav.map((item) => (
+        <a href={item.href} class="hidden hover:text-brand sm:inline">
+          {item.label}
+        </a>
+      ))}
+      <a href={url('/#contacto')} class="btn btn-ghost !py-2">
+        Agendar
+      </a>
+    </nav>
+  </div>
+</header>
