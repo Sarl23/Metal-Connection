@@ -1,24 +1,27 @@
 ---
-title: Neurodesarrollo
-order: 4
-summary: Acompañamiento a niños, niñas y adolescentes en su desarrollo cognitivo, emocional y escolar, de la mano con familia y colegio.
-audience: Niños, adolescentes, familias y colegios
-format: Valoración, intervención y orientación a cuidadores
+title: Estimulación cognitiva y neurodesarrollo
+order: 5
+summary: Actividades a la medida para fortalecer la atención, la memoria, el lenguaje y la autonomía.
+audience: Niños, adolescentes y adultos
+format: Sesiones individuales de 1 hora y media, online o presenciales en Duitama, con participación de la familia
 includes:
-  - Valoración del desarrollo y del aprendizaje
-  - Plan de intervención individual
-  - Orientación a madres, padres y cuidadores
-  - Recomendaciones para el aula y ajustes razonables (PIAR)
+  - Valoración inicial de habilidades y necesidades
+  - Plan de estimulación o rehabilitación cognitiva
+  - Actividades para continuar en casa
+  - Orientación a la familia y seguimiento
 ---
 
-Cada niño se desarrolla a su propio ritmo, pero hay señales que conviene mirar con atención: dificultades para concentrarse, para aprender a leer o escribir, para relacionarse o para manejar la frustración.
+Cada persona aprende y se desarrolla a su manera. Partimos de lo que ya puede hacer para fortalecer habilidades útiles en su vida diaria, el estudio y las relaciones.
 
-## Cómo es el proceso
+## Cuándo puede ser útil
 
-1. **Valoración.** Conversación con la familia y observación del niño o adolescente.
-2. **Plan.** Objetivos concretos y medibles, acordados con los cuidadores.
-3. **Acompañamiento.** Sesiones de intervención y pautas para la casa y el colegio.
+- TDAH o dificultades de atención y organización.
+- Dislexia y otras dificultades de aprendizaje.
+- Autismo.
+- Síndrome de Down o discapacidad intelectual.
+- Parálisis cerebral, en el área cognitiva y emocional.
+- Cambios cognitivos en la vida adulta.
 
-## Trabajo con el colegio
+## Qué recibes
 
-Cuando la familia lo autoriza, se comparten recomendaciones con docentes y orientación escolar para que los apoyos sean coherentes en todos los espacios.
+Un plan con metas realistas, actividades para casa y revisiones de avance. El trabajo complementa el de medicina, fonoaudiología, fisioterapia o terapia ocupacional.
