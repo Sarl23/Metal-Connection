@@ -11,6 +11,7 @@ export const site = {
     url: 'https://www.instagram.com/mentalconexion',
   },
   linkedin: 'https://www.linkedin.com/in/ariadna-casta%C3%B1o-lamprea-0631b917b/',
+  booking: 'https://calendar.app.google/JzifD5xg24JFXQX98',
   // Optional channels: fill in to show them in the contact section.
   whatsapp: '',
   email: '',
