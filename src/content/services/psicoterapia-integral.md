@@ -1,25 +1,26 @@
 ---
-title: Psicoterapia integral
-order: 2
-summary: Un espacio de terapia que se adapta a ti y no al revés. Individual, de pareja, familiar o grupal.
-audience: Adolescentes, adultos, parejas y familias
-format: Sesiones de 60 minutos
+title: Regulación emocional y mindfulness
+order: 3
+summary: Herramientas para atravesar emociones intensas sin que decidan por ti.
+audience: Adolescentes y adultos
+format: Sesiones de 60 a 70 minutos.
 includes:
-  - Terapia individual
-  - Terapia de pareja
-  - Terapia familiar
-  - Terapia grupal
+  - Valoración inicial de tus necesidades
+  - Prácticas de mindfulness guiadas
+  - Habilidades de tolerancia al malestar y regulación emocional
+  - Estrategias para cuidar tus relaciones
 ---
 
-La psicoterapia integral combina herramientas de distintos enfoques con evidencia —terapia cognitivo-conductual, terapia de aceptación y compromiso, terapia dialéctico-conductual y mindfulness— y las ajusta a la historia y al momento de cada persona.
+Este acompañamiento usa mindfulness y herramientas de la terapia dialéctico-conductual (DBT). Aprendes a notar lo que sientes, ponerle nombre y elegir cómo responder.
 
-## Motivos de consulta frecuentes
+## Cuándo puede ser útil
 
-- Ansiedad, estrés y dificultades para regular las emociones.
-- Estados de ánimo bajos y procesos de duelo.
-- Autoestima y relación con uno mismo.
-- Conflictos de pareja o familiares, separaciones y cambios de etapa.
+- Emociones que cambian rápido o se sienten desbordantes.
+- Impulsividad o reacciones de las que luego te arrepientes.
+- Relaciones intensas o inestables.
+- Diagnóstico o sospecha de trastorno límite de la personalidad.
+- Interés en aprender mindfulness para el día a día.
 
-## Cómo trabajamos
+## Qué recibes
 
-Empezamos con una primera sesión para entender qué te trae a consulta y acordar objetivos. A partir de ahí el proceso avanza a tu ritmo, con revisiones periódicas de cómo vamos.
+Un conjunto de habilidades practicadas en sesión y un plan para los momentos difíciles. Cuando el caso lo requiere, el trabajo se coordina con psiquiatría.

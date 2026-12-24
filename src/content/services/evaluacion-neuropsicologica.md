@@ -1,14 +1,14 @@
 ---
 title: Evaluación neuropsicológica
-order: 1
+order: 4
 summary: Una mirada detallada a la atención, la memoria, el lenguaje y las funciones ejecutivas para entender qué está pasando y qué hacer con ello.
 audience: Niños, adolescentes y adultos
-format: Sesiones de valoración e informe escrito
+format: Varias sesiones de valoración de unas 2 horas e informe escrito, online o presenciales en Duitama según las pruebas
 includes:
   - Entrevista inicial con la persona y su familia
   - Aplicación de pruebas según el motivo de consulta
   - Informe con resultados y recomendaciones
-  - Sesión de devolución para resolver dudas
+  - Sesión de devolución
 ---
 
 La evaluación neuropsicológica describe cómo funcionan los procesos cognitivos de una persona: atención, memoria, lenguaje, funciones ejecutivas y regulación emocional. No busca poner una etiqueta, sino ofrecer un mapa claro de fortalezas y dificultades.
